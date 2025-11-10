@@ -1,0 +1,13 @@
+{
+  "name": "website-kebaya-mangrove",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node api/send-email.js"
+  },
+  "dependencies": {
+    "nodemailer": "^7.0.0"
+  }
+}
